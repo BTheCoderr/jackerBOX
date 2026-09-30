@@ -1,16 +1,29 @@
-# jackerbox
+# JackerBox — Equipment Rental Mobile App
 
-A new Flutter project.
+<!-- repo-intro:start -->
+**Project snapshot:** A Flutter equipment-rental marketplace prototype focused on browsing inventory, media-rich listings, location-aware discovery, account flows, and Firebase-backed mobile architecture.
 
-## Getting Started
+**What it demonstrates:** Flutter/Dart · Firebase · maps · image handling · mobile marketplace UX.
+<!-- repo-intro:end -->
 
-This project is a starting point for a Flutter application.
+## Product direction
 
-A few resources to get you started if this is your first Flutter project:
+JackerBox explores the mobile side of an equipment-rental marketplace: finding gear, reviewing visual listings, working with location data, and supporting authenticated user flows.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+This repository represents the earlier Flutter implementation. A newer web/full-stack direction is available in **jackerboxV2**.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Core technology
+
+- Flutter / Dart
+- Provider + GoRouter
+- Firebase Auth / Firestore / Storage
+- Google Maps
+- Image picker and cached network images
+- Shared preferences for local state
+
+## Run locally
+
+```bash
+flutter pub get
+flutter run
+```
